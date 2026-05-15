@@ -1,0 +1,64 @@
+/* KonstruksiPro v6 — Design Tokens */
+
+    /* ═══════════════════════════════════════════════
+   DESIGN TOKENS — Cream / Warm Brown / White
+═══════════════════════════════════════════════ */
+    :root {
+      /* Background scale — white-cream */
+      --bg: #FFFFFF;
+      --bg2: #FAF7F4;
+      --bg3: #F3EEE8;
+      --bg4: #EBE3D9;
+      --surface: #FFFFFF;
+
+      /* Borders */
+      --border: rgba(139, 108, 75, .12);
+      --border2: rgba(139, 108, 75, .22);
+      --border3: rgba(139, 108, 75, .38);
+
+      /* Brand — warm brown / caramel */
+      --brand: #7C5630;
+      --brand2: #9B6D3E;
+      --brand3: rgba(124, 86, 48, .10);
+      --brand-light: #C4976A;
+      --brand-glow: 0 0 24px rgba(124, 86, 48, .15);
+
+      /* Semantic */
+      --red: #C0392B;
+      --red-soft: rgba(192, 57, 43, .09);
+      --red-border: rgba(192, 57, 43, .22);
+      --amber: #D4851A;
+      --amber-soft: rgba(212, 133, 26, .10);
+      --amber-border: rgba(212, 133, 26, .25);
+      --green: #2E7D52;
+      --green-soft: rgba(46, 125, 82, .10);
+      --green-border: rgba(46, 125, 82, .22);
+      --blue: #1F618D;
+      --blue-soft: rgba(31, 97, 141, .10);
+      --blue-border: rgba(31, 97, 141, .22);
+      --purple: #6C3483;
+      --purple-soft: rgba(108, 52, 131, .10);
+
+      /* Text */
+      --tx: #1C1208;
+      --tx2: #5C4D3A;
+      --tx3: #7A6650;
+      --tx4: #9E8D7A;
+
+      /* Shadows */
+      --sh1: 0 1px 4px rgba(124, 86, 48, .08), 0 3px 10px rgba(124, 86, 48, .05);
+      --sh2: 0 4px 16px rgba(124, 86, 48, .12), 0 1px 4px rgba(124, 86, 48, .08);
+      --sh3: 0 12px 40px rgba(124, 86, 48, .18), 0 4px 12px rgba(124, 86, 48, .10);
+
+      /* Typography */
+      --ff-head: 'Inter', 'DM Sans', system-ui, sans-serif;
+      --ff-body: 'DM Sans', sans-serif;
+      --ff-mono: 'JetBrains Mono', monospace;
+
+      /* Layout */
+      --r-sm: 6px;
+      --r-md: 10px;
+      --r-lg: 14px;
+      --sidebar-w: 244px;
+      --topbar-h: 56px;
+    }
